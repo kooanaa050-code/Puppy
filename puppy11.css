@@ -1,0 +1,83 @@
+*{
+  max-width: 100%;
+  padding:0%;
+  margin :0%;
+  
+}
+img{
+  max-width: 100%;
+}
+.footer1{
+  padding-bottom :15px;
+  color: white;
+  font-size: 17px;
+  text-align: center;
+  padding-top: 15px;
+  padding-bottom: 5px;
+}
+.blueBG{ 
+  padding-bottom: 5px;
+}
+.abebe{
+  
+padding: 2px 3px;
+margin-bottom:3px;#42445A
+  
+}
+.myheader {
+  text-align: center;
+  font-size :20px;
+color:white;
+}
+#banner{ 
+  margin-bottom :12px;
+
+}
+img{
+  max-width:100%;
+}
+.puppysection{
+    margin-right: auto;
+  margin-left: auto;
+  max-width :300px;
+
+  display: flex;
+
+}
+#b{ text-align: center;}
+.puppy1,
+.puppy-missing,
+.puppy2{
+  width: 33%  ;
+    margin-right:auto ;
+  margin-left: auto;
+}
+.puppy1 img,
+.puppy-missing img,
+.puppy2 img{
+  width: 100%  }
+  .blueBG {
+    background-color :cornflowerblue;
+}
+
+#b{padding-bottom: 20px;
+font-size :20px;
+margin-top: 8px;
+  
+}
+.fixd{
+  margin-right: 40px;
+  margin-left: 40p3yx;
+}
+.puppy-missing{
+background-color:#f04d65;
+text-align:center;
+margin-bottom :9px;
+}
+.puppy-missing{
+  margin-right: 5px;
+  margin-left: 5px;
+}
+.goot{
+  margin-right:5px;
+}
